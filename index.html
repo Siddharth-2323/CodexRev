@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Frontend Mini Game</p>
+        <h1>Tic-Tac-Toe</h1>
+        <p class="subtitle">Take turns, make three in a row, and reset to play again.</p>
+      </header>
+
+      <section class="status-card" aria-live="polite">
+        <div class="status-text" id="status">X goes first</div>
+        <button class="reset" id="reset" type="button">Reset board</button>
+      </section>
+
+      <section class="board" role="grid" aria-label="Tic-tac-toe board">
+        <button class="cell" data-index="0" role="gridcell" aria-label="Cell 1"></button>
+        <button class="cell" data-index="1" role="gridcell" aria-label="Cell 2"></button>
+        <button class="cell" data-index="2" role="gridcell" aria-label="Cell 3"></button>
+        <button class="cell" data-index="3" role="gridcell" aria-label="Cell 4"></button>
+        <button class="cell" data-index="4" role="gridcell" aria-label="Cell 5"></button>
+        <button class="cell" data-index="5" role="gridcell" aria-label="Cell 6"></button>
+        <button class="cell" data-index="6" role="gridcell" aria-label="Cell 7"></button>
+        <button class="cell" data-index="7" role="gridcell" aria-label="Cell 8"></button>
+        <button class="cell" data-index="8" role="gridcell" aria-label="Cell 9"></button>
+      </section>
+
+      <section class="rules">
+        <h2>How to play</h2>
+        <ul>
+          <li>Players alternate placing X and O on the grid.</li>
+          <li>First player to connect three wins.</li>
+          <li>If all cells fill with no winner, it is a draw.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
